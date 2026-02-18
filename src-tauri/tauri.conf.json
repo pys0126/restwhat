@@ -1,0 +1,37 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "restwhat",
+  "version": "0.1.0",
+  "identifier": "com.restwhat.app",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "休了么 - 健康办公",
+        "width": 1000,
+        "height": 800,
+        "resizable": true,
+        "fullscreen": false
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["deb", "rpm", "appimage", "msi", "dmg"],
+    "icon": [
+      "icons/icon.ico"
+    ],
+    "category": "Utility",
+    "copyright": "Copyright 2026 RestWhat",
+    "longDescription": "休了么 - 办公健康提醒休息桌面应用",
+    "publisher": "uodrad"
+  }
+}
