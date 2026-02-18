@@ -17,9 +17,9 @@ const isAutoStart = ref(false); // 自动启动状态
 const timerId = ref(null); // 定时器ID
 
 // 从本地存储读取定时器间隔，如果没有则使用默认值45分钟
-const timerInterval = ref(parseInt(localStorage.getItem('timerInterval') || '45'));
+const timerInterval = ref(parseInt(localStorage.getItem('timerInterval') || '20'));
 // 从本地存储读取休息时间，如果没有则使用默认值300秒（5分钟）
-const restTime = ref(parseInt(localStorage.getItem('restTime') || '300'));
+const restTime = ref(parseInt(localStorage.getItem('restTime') || '20'));
 
 // 监听 timerInterval 变化，自动保存到本地存储
 watch(timerInterval, (newVal) => {
