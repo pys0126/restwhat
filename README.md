@@ -17,6 +17,22 @@
 - **数据统计**: 可视化展示健康数据
 - **极简设计**: 简洁美观的用户界面
 
+<table align="center">
+  <tr>
+    <th style="text-align: center;">主页</th>
+    <th style="text-align: center;">休息页</th>
+  </tr>
+  <tr>
+    <td style="text-align: center;">
+      <img src="docs/index.png">
+    </td>
+    <td style="text-align: center;">
+      <img src="docs/rest.png">
+    </td>
+  </tr>
+</table>
+
+
 ## 🛠 技术栈
 
 - **前端**: Vue 3 + JavaScript + Tailwind CSS
