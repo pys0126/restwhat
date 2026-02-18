@@ -2,6 +2,14 @@
 
 一个帮助办公人群定时休息并记录健康习惯的跨平台桌面应用，支持Windows、macOS和Linux平台。
 
+**项目地址：** [Gitee](https://gitee.com/uodrad/restwhat) | [GitHub](https://github.com/pys0126/restwhat)
+
+**下载软件包：**
+- Windows: [restwhat_0.1.0_x64_en-US.msi](https://github.com/pys0126/restwhat/releases/download/v0.1.0/restwhat_0.1.0_x64_en-US.msi)
+- Debian/Ubuntu: [restwhat_0.1.0_amd64.deb](https://github.com/pys0126/restwhat/releases/download/v0.1.0/restwhat_0.1.0_amd64.deb)
+- Linux: [restwhat_0.1.0_amd64.AppImage](https://github.com/pys0126/restwhat/releases/download/v0.1.0/restwhat_0.1.0_amd64.AppImage)
+- MacOS（ARM/X86）: [restwhat_0.1.0_universal.dmg](https://github.com/pys0126/restwhat/releases/download/v0.1.0/restwhat_0.1.0_universal.dmg)
+
 ## 🌟 核心功能
 
 - **定时提醒**: 间隔提醒用户起身活动
