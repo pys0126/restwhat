@@ -362,8 +362,7 @@
             </svg>
         </div>
         <h2 class="end-title">休息结束</h2>
-        <p class="end-message">3秒后自动返回主页</p>
-        <button class="end-button" onclick="window.location.href='index.html'">立即返回</button>
+        <button class="end-button" onclick="window.location.href='index.html'">返回主页</button>
     </div>
 
     <script>
@@ -457,10 +456,6 @@
             } else {
                 clearInterval(timerInterval);
                 showEndScreen();
-                // 回到首页
-                setTimeout(function() {
-                    window.location.href = 'index.html';
-                }, 3000);
             }
         }
 

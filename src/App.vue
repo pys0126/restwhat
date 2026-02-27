@@ -333,7 +333,8 @@ async function startTimer() {
     window.location.href = `rest.html?timer=${restTime.value}`;
     // 将窗口带到前台
     try {
-      nowWindow.center(); // 居中窗口
+      nowWindow.setAlwaysOnTop(true);  // 始终保持在最前面
+      nowWindow.center();  // 居中窗口
       nowWindow.show();       // 显示窗口
       nowWindow.setFocus();   // 设置焦点
     } catch (err) {
